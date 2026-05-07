@@ -1,0 +1,46 @@
+{
+  "daily_recommendations": 5,
+  "output_dir": "reports",
+  "database_path": "data/papers.sqlite3",
+  "source": {
+    "days_back": 30,
+    "max_candidates": 20,
+    "arxiv_cache_path": "data/arxiv_cache.json",
+    "arxiv_min_interval_hours": 6,
+    "arxiv_query_delay_seconds": 4.0,
+    "arxiv_retry_delay_seconds": 30.0,
+    "openalex_enabled": true,
+    "openalex_min_interval_hours": 168,
+    "openalex_cache_path": "data/openalex_cache.json",
+    "arxiv_categories": ["cs.AI", "cs.LG", "cs.CL", "cs.CV", "cs.NE", "eess.IV", "q-bio.NC"],
+    "ccf_a_venues": [
+      "AAAI",
+      "ACL",
+      "CVPR",
+      "ICCV",
+      "ICML",
+      "KDD",
+      "MICCAI",
+      "Medical Image Analysis",
+      "NeurIPS",
+      "SIGIR",
+      "TMI",
+      "ICLR"
+    ]
+  },
+  "llm": {
+    "provider": "deepseek",
+    "base_url": "https://api.deepseek.com",
+    "model": "deepseek-v4-flash",
+    "selection_model": "deepseek-v4-flash",
+    "summary_model": "deepseek-v4-pro",
+    "temperature": 0.2,
+    "max_tokens": 4096,
+    "rerank_enabled": true,
+    "title_filter_enabled": true,
+    "title_filter_pool_size": 120,
+    "rerank_pool_size": 30,
+    "min_relevance": 0.65,
+    "score_cache_path": "data/deepseek_score_cache.json"
+  }
+}

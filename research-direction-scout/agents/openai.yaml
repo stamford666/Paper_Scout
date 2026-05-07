@@ -1,0 +1,7 @@
+interface:
+  display_name: "Research Direction Scout"
+  short_description: "Maintain a paper-scouting research profile."
+  default_prompt: "Use $research-direction-scout to update my paper recommendation profile from advisor pages and seed papers."
+
+policy:
+  allow_implicit_invocation: true

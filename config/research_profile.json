@@ -1,0 +1,127 @@
+{
+  "advisor_homepage": "https://lin-zhao-research.github.io/",
+  "research_interests": [
+    "vision-language model visual reasoning",
+    "brain-inspired AI for multimodal foundation models",
+    "query-guided visual concept activation",
+    "medical vision-language foundation models",
+    "biomedical image analysis with fMRI and EEG"
+  ],
+  "selection_policy": {
+    "daily_quota_behavior": "Fill the requested daily recommendation count by relative semantic fit. Do not require every paper to match the seed paper exactly.",
+    "core_topics": [
+      "VLM visual reasoning, especially spatial, relational, multi-object, or evidence-grounded reasoning",
+      "query-guided visual focus, visual concept activation, concept-neuron interfaces, sparse autoencoders, or feature binding for VLMs",
+      "medical vision-language models, biomedical multimodal foundation models, and VLM-based medical image analysis",
+      "brain-inspired AI, fMRI/EEG visual representation modeling, brain decoding, and biologically inspired multimodal representation learning"
+    ],
+    "acceptable_adjacent_topics": [
+      "language-guided segmentation, grounding, localization, open-vocabulary detection, and human-object interaction when text or VLM reasoning is central",
+      "multimodal reasoning benchmarks, hallucination analysis, robustness analysis, OOD/anomaly localization, and visual relation evaluation for VLMs",
+      "flow matching, diffusion, representation geometry, sparse representation learning, or concept discovery when applicable to visual/multimodal reasoning",
+      "medical imaging foundation models, anomaly localization, cross-modal medical alignment, and zero-shot medical VLM evaluation",
+      "neuroscience-inspired optimization or representation learning when connected to vision, multimodal learning, or brain-like mechanisms"
+    ],
+    "soft_downrank": [
+      "generic image classification or segmentation without language, VLM, medical foundation model, brain signal, or concept mechanism",
+      "pure model efficiency, architecture search, or training recipe papers unless they directly improve VLM/multimodal/brain-inspired representation",
+      "general LLM papers without visual, biomedical multimodal, or representation-mechanism connection"
+    ],
+    "hard_reject": [
+      "software engineering, code generation, vulnerability analysis, security, binary analysis",
+      "text-only RAG, text-only alignment, generic recommender systems, tabular ML",
+      "surveys or position papers unless explicitly needed for mapping a new direction"
+    ]
+  },
+  "positive_keywords": [
+    "vlm",
+    "vision-language model",
+    "vision language model",
+    "multimodal large language model",
+    "multimodal foundation model",
+    "visual reasoning",
+    "spatial reasoning",
+    "relational reasoning",
+    "multi-object reasoning",
+    "visual question answering",
+    "query-guided",
+    "visual concept",
+    "concept activation",
+    "concept neuron",
+    "neuron vocabulary",
+    "sparse neuron",
+    "sparse autoencoder",
+    "sparse coding",
+    "top-down attention",
+    "visual focus",
+    "feature binding",
+    "medical vision-language",
+    "medical vlm",
+    "biomedical multimodal",
+    "medical imaging foundation model",
+    "fMRI",
+    "EEG",
+    "brain-inspired AI",
+    "computational neuroscience",
+    "brain function mapping",
+    "brain decoding",
+    "visual representation",
+    "Qwen2.5-VL",
+    "LLaVA",
+    "CV-Bench",
+    "BLINK"
+  ],
+  "negative_keywords": [
+    "agent",
+    "agentic",
+    "tool use",
+    "software engineering",
+    "vulnerability",
+    "security",
+    "binary analysis",
+    "survey",
+    "position paper",
+    "purely text-only",
+    "text-only alignment",
+    "subjective evaluation",
+    "retrieval augmented generation only",
+    "recommendation system",
+    "tabular data",
+    "generic medical image classification",
+    "cnn feature extractor",
+    "skin disease classification"
+  ],
+  "seed_papers": [
+    {
+      "title": "NeuronEye: Query-Guided Visual Concept Activation for Vision-Language Reasoning",
+      "url": "D:\\出国\\zhaolin\\exp\\nips2026\\NeurIPS_2026_NeuronEye.pdf",
+      "keywords": [
+        "vision-language reasoning",
+        "query-guided visual focus",
+        "sparse neuron space",
+        "sparse autoencoder",
+        "concept-level clusters",
+        "top-down modulation",
+        "perceptual concept suppression",
+        "frozen VLM backbone",
+        "CV-Bench",
+        "BLINK"
+      ],
+      "notes": "Representative seed for VLM visual reasoning. It treats dense VLM hidden states as entangled representations and adds a plug-in sparse concept-neuron interface that activates query-relevant visual concepts, localizes evidence patches, suppresses dominant irrelevant perceptual directions, and improves spatial/relational reasoning without updating the VLM backbone."
+    },
+    {
+      "title": "Advisor profile: Lin Zhao, MI2 Lab",
+      "url": "https://lin-zhao-research.github.io/",
+      "keywords": [
+        "AI and healthcare",
+        "brain-inspired AI",
+        "large foundation models",
+        "vision-language modeling",
+        "medical imaging",
+        "fMRI",
+        "EEG"
+      ],
+      "notes": "Use as long-term direction signal: bridge biological and artificial intelligence, build multimodal foundation models, and apply AI to biomedical imaging and clinical problems."
+    }
+  ]
+}

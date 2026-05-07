@@ -1,0 +1,18 @@
+{
+  "liked": [
+    {
+      "title": "Example paper you want more like",
+      "url": "",
+      "reason": "The method is close to my intended research direction.",
+      "keywords": ["visual reasoning", "concept activation"]
+    }
+  ],
+  "disliked": [
+    {
+      "title": "Example paper you do not want more like",
+      "url": "",
+      "reason": "Too far from VLM visual reasoning or biomedical foundation models.",
+      "keywords": ["text-only", "survey"]
+    }
+  ]
+}
